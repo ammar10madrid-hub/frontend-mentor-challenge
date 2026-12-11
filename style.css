@@ -25,13 +25,13 @@ body {
     font-family: var(--outfit);
 }
 .container {
-    width: 710px;
+    width: 50%;
     padding: 1.5rem;
     background-color: white;
     border-radius: 15px;
 }
 .image {
-    width: 650px;
+    width: 100%;
     border-radius: 10px;
     overflow: hidden;
     margin: auto;
@@ -110,4 +110,47 @@ h3 {
 .instructions span {
     color: var(--Stone-900);
     font-weight: 700;
+}
+.nutrition p{
+    margin-bottom: 1rem;
+    color: var(--Stone-900);
+}
+.nutrition ul {
+    list-style-type: none;
+}
+.nutrition li {
+    display: flex;
+    padding: 0.8rem 2rem;
+    border-bottom: 1px solid var(--Stone-150);
+}
+.nutrition li:last-child {
+    border: none;
+}
+.nutrition .label {
+    width: 60%;
+}
+.nutrition .value {
+    color: var(--Brown-800);
+    font-weight: 700;
+}
+
+@media (max-width: 670px) {
+    body {
+        padding: 0;
+    }
+    .container {
+        width: 90%;
+    }
+}
+@media (max-width: 440px) {
+    .container {
+        width: 100%;
+    }
+    .image {
+        margin: 0;
+        width: 100%;
+    }
+    img {
+        width: 100%;
+    }
 }
